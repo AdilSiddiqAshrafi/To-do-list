@@ -1,0 +1,71 @@
+.sec1 {
+    background-color: rgb(192, 243, 243);
+    width: 500px;
+    margin: auto;
+    display: block;
+}
+
+#text {
+    width: 300px;
+    height: 23px;
+    border-radius: 7px;
+    border: 3px solid blue;
+    background-color: rgb(232, 249, 255);
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    font-size: medium;
+}
+
+.input {
+    display: flex;
+    justify-content: center;
+}
+
+.submit,.update{
+    height: 30px;
+    width: 75px;
+    border-radius: 7px;
+    font-size: medium;
+    text-align: center;
+    background-color: rgb(157, 218, 238);
+    border: none;
+}
+
+button:hover {
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+h1 {
+    margin-left: 175px;
+    padding-top: 50px;
+}
+.clear-btn{
+margin-top: 20px;
+text-align: center;
+}
+.btn-clear{
+    width: 100px;
+    background-color: transparent;
+    border: none;
+    color: red;
+    text-shadow: 1px 1px 2px rgb(219, 139, 139);
+    font-size: medium;
+}
+
+.cont{
+    display: flex;
+    justify-content:space-evenly;
+}
+
+.ed-del{
+    padding-top: 20px;
+}
+
+ .edit,.delete{
+    border: none;
+    border-radius: 6px;
+    background-color: rgb(232, 249, 255);
+     box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+ }
+ .first{
+    padding-right: 200px;
+ }
